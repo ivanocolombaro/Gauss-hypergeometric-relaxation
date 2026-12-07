@@ -25,7 +25,7 @@ The script writes (or replaces) `gauss-transition.dat` and `gauss-density.dat` i
 If you use this code or data, please cite the accompanying paper and this repository:
 
 ```bibtex
-@misc{colombaro2026GitHubKU,
+@misc{colombaro2026GitHubG,
   author       = {Colombaro, I. and Tudela-Pi, M.},
   title        = {Gauss-hypergeometric relaxation: code and data},
   year         = {2026},
